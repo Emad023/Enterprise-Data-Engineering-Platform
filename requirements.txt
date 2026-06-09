@@ -1,0 +1,15 @@
+pandas
+numpy
+pyarrow
+openpyxl
+
+sqlalchemy
+psycopg2-binary
+
+jupyter
+notebook
+
+matplotlib
+seaborn
+
+python-dotenv
